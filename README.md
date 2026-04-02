@@ -2,11 +2,7 @@
  
 2.i have dowloaded super store data set https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting kindly provde step by step process to create dashboard for excel
 
-Perfect! The **Superstore Sales dataset** from Kaggle is one of the best for practicing Excel dashboards. I’ll give you a **step-by-step guide to create a professional dashboard** in Excel.
 
-We'll focus on **KPIs, charts, and slicers**.
-
----
 
 # 🛠 Step-by-Step Excel Dashboard: Superstore Dataset
 
